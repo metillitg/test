@@ -14,6 +14,7 @@ struct ContentView: View {
 
     var body: some View {
         NavigationViewWrapper {
+            
             List {
                 ForEach(items) { item in
                     NavigationLink {
